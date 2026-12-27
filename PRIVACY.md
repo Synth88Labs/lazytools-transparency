@@ -9,4 +9,4 @@ Separate services can receive limited visit data:
 - Ratings send the rating and tool identifier needed to show aggregate scores.
 - Normal hosting logs can include IP address, browser details, requested page and time for security and reliability.
 
-LazyTools does not run third party advertising scripts. Read the full policy at https://lazytools.io/privacy/. Questions: privacy@lazytools.io
+LazyTools does not run third party advertising scripts. Read the full policy at https://lazytools.io/privacy/. Questions: synth88labs@gmail.com
