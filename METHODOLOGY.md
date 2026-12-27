@@ -11,4 +11,4 @@ Checks include:
 - Mobile layout, keyboard access where practical, and clear error states.
 - Privacy wording that separates tool input from analytics, ratings and hosting logs.
 
-Corrections can be sent to privacy@lazytools.io. Include the page URL, the input you used if it is safe to share, the result shown and the result expected. Do not send passwords, private files or personal documents.
+Corrections can be sent to synth88labs@gmail.com. Include the page URL, the input you used if it is safe to share, the result shown and the result expected. Do not send passwords, private files or personal documents.
