@@ -19,4 +19,4 @@ This repository contains public transparency notes for https://lazytools.io/. It
 Read the privacy policy at https://lazytools.io/privacy/ and the trust information at https://lazytools.io/trust/. Tool inputs are designed to be processed in your browser. You can test many tools after the page loads by turning off your network connection, then checking that the tool still works. Analytics and ratings are separate from tool input and are described in the privacy policy.
 
 ## Ownership
-LazyTools is operated by Synth88 Labs. Contact: privacy@lazytools.io
+LazyTools is operated by Synth88 Labs. Contact: synth88labs@gmail.com
